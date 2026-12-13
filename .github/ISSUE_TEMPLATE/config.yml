@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security Vulnerability
+    url: mailto:security@tectolt.com
+    about: Report security issues privately instead of opening a public issue.
+  - name: General Support & Enquiries
+    url: mailto:hello@tectolt.com
+    about: Reach out directly for non-bug questions or studio enquiries.
