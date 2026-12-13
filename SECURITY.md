@@ -2,11 +2,16 @@
 
 ## Reporting a Vulnerability
 
-Please do not open public GitHub issues for security vulnerabilities.
+Do not open public GitHub issues, pull requests, or discussions for security vulnerabilities.
 
-Email **security@tectolt.dev** with:
-- The affected repository or service
+Email **security@tectolt.com** with:
+- The affected repository, service, or endpoint
 - Steps to reproduce or a minimal proof of concept
-- Any relevant version, commit hash, or environment details
+- Relevant version numbers, commit hashes, or environment details
+- Your assessment of the potential impact
 
-You will receive an acknowledgement within 72 hours. Once verified, we will coordinate a fix and disclosure timeline with you.
+### Response Timeline
+- **Acknowledgement:** Within 72 hours
+- **Triage & fix:** Coordinated privately before any public disclosure
+
+Please allow reasonable time to investigate and ship a patch before disclosing details publicly.
