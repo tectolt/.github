@@ -1,0 +1,38 @@
+name: Bug Report
+description: Report reproducible unexpected behaviour
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Description
+      description: Concise description of the bug and what you expected to happen instead.
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to Reproduce
+      description: Minimal steps, commands, or inputs required to trigger the issue.
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, browser/runtime version, and app version or commit hash.
+      placeholder: "e.g. Windows 11, Chrome 131, v0.2.0"
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / Output
+      description: Relevant stack traces, console errors, or screenshots.
+      render: shell
