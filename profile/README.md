@@ -7,7 +7,7 @@ Independent engineering studio building encrypted communication platforms, real-
 - **Support:** support@tectolt.com
 - **Privacy:** privacy@tectolt.com
 - **Security:** security@tectolt.com
-- **Socials:** [YouTube](https://youtube.com/@Tectolt) · [Bluesky](https://bsky.app/profile/tectolt.com) · [X](https://x.com/tectolt) · [Twitch](https://twitch.tv/tectolt)
+- **Socials:** [YouTube](https://youtube.com/@Tectolt) · [Bluesky](https://bsky.app/profile/tectolt.com) · [X](https://x.com/tectolt) · [Twitch](https://twitch.tv/tectolt) · [Reddit](https://reddit.com/u/tectolt) · [TikTok](https://tiktok.com/@tectolt)
 
 ### Projects
 - **[ThreadVex](https://threadvex.tectolt.com)** *(Beta · Invite-Only)* — Zero-knowledge end-to-end encrypted workspace communication with real-time rooms, nested threads, global DMs, WebRTC voice & video, and web, desktop, and Android clients. Built with TypeScript, Rust, Tauri, and Cloudflare Workers.
