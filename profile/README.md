@@ -12,7 +12,7 @@ Independent engineering studio building encrypted communication platforms, real-
 ### Projects
 - **[ThreadVex](https://threadvex.tectolt.com)** *(Beta · Invite-Only)* — Zero-knowledge end-to-end encrypted workspace communication with real-time rooms, nested threads, global DMs, WebRTC voice & video, and web, desktop, and Android clients. Built with TypeScript, Rust, Tauri, and Cloudflare Workers.
 - **[SWARMOUT](https://swarmout.tectolt.com)** *(Pre-Launch)* — Daily hivemind-inversion puzzle game and real-time multiplayer party game (2–50 players) built on React 19, Cloudflare Workers, Durable Objects, D1, and R2.
-- **[Rotor & Steel](https://github.com/tectolt/rotor-and-steel)** *(Open Source · MIT)* — MCHeli-inspired tactical combined-arms vehicle mod for Minecraft 1.21.1 (Fabric) with helicopters, jets, tanks, AA turrets, cockpit avionics, and custom JSON + `.obj` resource packs.
+- **[Rotor & Steel](https://github.com/tectolt/rotor-and-steel)** *(Open Source · MIT)* — Tactical combined-arms vehicle mod for Minecraft 1.21.1 (Fabric) with helicopters, jets, tanks, AA turrets, cockpit avionics, and custom JSON + `.obj` resource packs.
 
 ### Focus Areas
 - **Platforms** — Zero-knowledge messaging, nested discussions, and real-time voice infrastructure
